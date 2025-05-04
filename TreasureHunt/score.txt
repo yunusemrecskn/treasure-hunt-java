@@ -1,0 +1,7 @@
+emre,level1,-15
+emre,level2,-10
+mehmet,level1,45
+mehmet,level2,20
+emre,seviye1,15
+emre,level2,0
+as,seviye1,10
